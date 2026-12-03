@@ -1,22 +1,22 @@
-\# Traceability note 
+\# Traceability Note
 
-&#x20; 
 
-| Field | Value | 
 
-|---|---| 
+| Field | Value |
 
-| Change request / Issue | #1 https://github.com/YOU/scm-lab-evidence/issues/1 | 
+|---|---|
 
-| Branch | issue-1-traceability-template | 
+| Change request / Issue | #1 – Add traceability note template for Session 2 (https://github.com/audrie22/scm-lab-evidence/issues/1) |
 
-| Pull request | #2 https://github.com/YOU/scm-lab-evidence/pull/2 | 
+| Branch | issue-1-traceability-template |
 
-| Reviewer / review evidence | name, review type (comment/approve), date, link | 
+| Pull request | #2 – Add traceability note template (https://github.com/audrie22/scm-lab-evidence/pull/2) |
 
-| Merge result | merged into main, merge commit abc1234, date | 
+| Reviewer / review evidence | audrie22 – Comment review submitted on 3 December 2026 |
 
-| Affected files | session2/traceability-note.md | 
+| Merge result | Merged into main, merge commit 716df32, 3 December 2026 |
 
-| Verification | how you checked the acceptance criteria |
+| Affected files | session2/traceability-note.md |
+
+| Verification | Verified that all required fields are included in the template, reviewed the changes through Pull Request #2, and confirmed that the pull request was successfully merged into main. |
 
